@@ -4,7 +4,6 @@ An Excel-based management information system (MIS) portfolio project combining s
 
 ![Project presentation preview](Project_Preview.png)
 
-# Project title
 
 ## Project files
 
@@ -29,7 +28,7 @@ An Excel-based management information system (MIS) portfolio project combining s
 
 The workbook contains 17 worksheets, including:
 
-- **Reporting:** `MIS_Dashboard`, `MIS_Interactive_Dashboard`, `Project_Wise_MIS`, `Monthly_MIS`, `MIS_Calculations`, `Inventory_Analysis`
+- **Reporting:** `MIS_Dashboard`, `MIS_Interactive_Dashboard`, `Project_Wise_MIS`, `Monthly_MIS`, `MIS_Calculations`, `Inventory_Analysis`, `MIS_Pivot_Reports`
 - **Market research and reference:** `Market_Intelligence`, `Project_Master`, `Data_Dictionary`, `Data_Quality_Log`
 - **Operational data:** `Inventory`, `Leads`, `Site_Visits`, `Bookings`, `Payments`
 - **Guide:** `Read_Me`
@@ -50,7 +49,7 @@ The workbook contains 17 worksheets, including:
 | Refunds | ₹0.34 crore |
 | Net payment collections | ₹30.73 crore |
 | Gross payment collection rate | 43.63% |
-| Outstanding booking balance rate | 56.37% |
+| Outstanding balance rate | 56.37% |
 
 *Figures are based on the workbook's defined reporting scope. Project-wise totals include simulated payments beyond 31 December 2025, while monthly reporting is limited to 2025; these scopes should not be compared as if they were identical.*
 
