@@ -2,7 +2,7 @@
 
 An Excel-based management information system (MIS) portfolio project combining simulated real-estate sales operations with public residential market research for Bengaluru, India. The project demonstrates how operational data can be structured, validated, analysed and presented to support sales, inventory and collections monitoring.
 
-![Project presentation preview](Project_Preview.png)
+![Project presentation preview](Project_Preview.png) 
 
 
 ## Project files
